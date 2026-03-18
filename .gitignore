@@ -1,0 +1,21 @@
+# env files (contain private keys & secrets)
+.env
+.env.*
+!.env.example
+!.env.local.example
+
+# dependencies
+node_modules/
+
+# build artifacts
+contracts/artifacts/
+contracts/cache/
+
+# OS / IDE
+.DS_Store
+.claude/
+
+# frontend (handled by frontend/.gitignore too)
+frontend/.next/
+frontend/out/
+frontend/build/
